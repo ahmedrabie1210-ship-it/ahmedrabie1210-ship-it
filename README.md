@@ -18,7 +18,3 @@ At IEEE I have been an instructor on the AI & Data Science track since January 2
 ## Links
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-rabie-mahmoud)
-
-0:15
-Now
-
